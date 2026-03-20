@@ -1,0 +1,13 @@
+fecha,tipo,categoria,subcategoria,descripcion,cuenta,monto,tags
+2026-01-01,income,Salario,Sueldo,Salario mensual enero,Banco,3500,fijo
+2026-01-03,expense,Vivienda,Alquiler,Pago alquiler departamento,Banco,1100,fijo
+2026-01-05,expense,Comida,Supermercado,Compra quincenal supermercado,Tarjeta,165,variable
+2026-01-08,expense,Transporte,Combustible,Carga de combustible,Efectivo,45,variable
+2026-01-10,income,Freelance,Desarrollo,Landing page cliente local,Banco,650,proyecto
+2026-01-12,expense,Salud,Gym,Mensualidad gimnasio,Tarjeta,35,fijo
+2026-01-15,expense,Entretenimiento,Streaming,Plataforma de series,Tarjeta,12,suscripcion
+2026-01-20,expense,Educacion,Cursos,Curso de Next.js avanzado,Tarjeta,79,inversion
+2026-01-24,expense,Comida,Delivery,Cena fin de semana,Tarjeta,22,imprevisto
+2026-02-01,income,Salario,Sueldo,Salario mensual febrero,Banco,3500,fijo
+2026-02-03,expense,Vivienda,Servicios,Factura electricidad y agua,Banco,96,fijo
+2026-02-07,income,Inversiones,Dividendos,Dividendos ETF global,Banco,120,inversion
